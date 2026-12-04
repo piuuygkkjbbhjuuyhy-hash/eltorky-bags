@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة التركي للشنط البلاستيك - طلب أوردر</title>
+    <!-- خط تجوال العربي لجمال التصميم -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo-badge">مصنع ومتجر</div>
+            <h1>شركة التركي للشنط البلاستيك</h1>
+            <p>سجل مواصفات أوردرك بدقة وهنتواصل معاك لتأكيد التنفيذ</p>
+        </header>
+
+        <form id="orderForm" class="order-form">
+            
+            <!-- بيانات العميل -->
+            <div class="section-title">البيانات الأساسية</div>
+            
+            <div class="form-group">
+                <label for="clientName">اسم العميل / المحل <span class="required">*</span></label>
+                <input type="text" id="clientName" placeholder="اكتب اسمك أو اسم شركتك" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="clientPhone">رقم التليفون (واتساب) <span class="required">*</span></label>
+                    <input type="tel" id="clientPhone" placeholder="01xxxxxxxxx" pattern="[0-9]{11}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">الكمية المطلوبة (بالكيلو) <span class="required">*</span></label>
+                    <input type="number" id="quantity" min="1" placeholder="مثال: 50" required>
+                </div>
+            </div>
+
+            <!-- مواصفات الشنطة -->
+            <div class="section-title">مواصفات التصنيع</div>
+
+            <!-- نوع اليد -->
+            <div class="form-group">
+                <label>نوع اليد <span class="required">*</span></label>
+                <div class="radio-grid">
+                    <label class="radio-card">
+                        <input type="radio" name="handleType" value="حمالة" checked>
+                        <span class="card-content">
+                            <span class="title">يد حمالة</span>
+                        </span>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="handleType" value="كلوة">
+                        <span class="card-content">
+                            <span class="title">يد كلوة</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- الطباعة -->
+            <div class="form-group">
+                <label>نظام الطباعة <span class="required">*</span></label>
+                <div class="radio-grid">
+                    <label class="radio-card">
+                        <input type="radio" name="printSide" value="وش بس" checked>
+                        <span class="card-content">
+                            <span class="title">وش بس</span>
+                        </span>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="printSide" value="وش وضهر">
+                        <span class="card-content">
+                            <span class="title">وش وضهر</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- الألوان -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="bagColor">لون الشنطة <span class="required">*</span></label>
+                    <input type="text" id="bagColor" placeholder="مثال: أبيض، أسود، كحلي..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="printColor">لون الطباعة <span class="required">*</span></label>
+                    <input type="text" id="printColor" placeholder="مثال: ذهبي، أحمر، لونين..." required>
+                </div>
+            </div>
+
+            <!-- نوع الكسرة -->
+            <div class="form-group">
+                <label>نوع الكسرة <span class="required">*</span></label>
+                <div class="radio-grid three-cols">
+                    <label class="radio-card">
+                        <input type="radio" name="gussetType" value="بالجنب" checked>
+                        <span class="card-content">
+                            <span class="title">كسرة بالجنب</span>
+                        </span>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="gussetType" value="من تحت">
+                        <span class="card-content">
+                            <span class="title">كسرة من تحت</span>
+                        </span>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="gussetType" value="بدون كسرة">
+                        <span class="card-content">
+                            <span class="title">بدون كسرة</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- الإكلاشيه -->
+            <div class="form-group">
+                <label>حالة الإكلاشيه <span class="required">*</span></label>
+                <div class="radio-grid">
+                    <label class="radio-card">
+                        <input type="radio" name="clicheStatus" value="جديد" checked>
+                        <span class="card-content">
+                            <span class="title">إكلاشيه جديد</span>
+                            <span class="sub">أول مرة تطبع عندنا</span>
+                        </span>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="clicheStatus" value="قديم">
+                        <span class="card-content">
+                            <span class="title">إكلاشيه قديم</span>
+                            <span class="sub">موجود في المصنع مسبقاً</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- ملاحظات إضافية -->
+            <div class="form-group">
+                <label for="notes">ملاحظات أو مقاس الشنطة (اختياري)</label>
+                <textarea id="notes" rows="3" placeholder="اكتب المقاس المطلوب (مثلاً 30×40) أو أي تفاصيل إضافية..."></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="submit-btn">
+                <span>إرسال الطلب الآن</span>
+            </button>
+
+            <div id="statusMessage" class="status-message"></div>
+        </form>
+    </div>
+
+    <!-- ربط ملف الجافاسكريبت كـ Module لدعم Firebase الحديث -->
+    <script type="module" src="javascript.js"></script>
+</body>
+</html>
